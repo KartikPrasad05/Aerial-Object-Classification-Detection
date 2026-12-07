@@ -1,0 +1,26 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Datasets & large archives (kept locally, not pushed)
+Object_Detaction_Dataset/
+classification_dataset/
+*.zip
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
